@@ -1,0 +1,8 @@
+
+{
+  "name": "EventHive - Ticket Booking & Scanning",
+  "description": "A modern event management and ticket booking system that allows users to book tickets for events and includes a barcode scanner for ticket verification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
